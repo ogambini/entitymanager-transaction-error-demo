@@ -1,0 +1,91 @@
+############################
+# Compilación / Build
+############################
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+############################
+# Logs
+############################
+*.log
+logs/
+log/
+
+############################
+# Archivos temporales
+############################
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+############################
+# Sistema operativo
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# IntelliJ IDEA
+############################
+.idea/
+*.iml
+*.iws
+out/
+
+############################
+# VS Code (por si acaso)
+############################
+.vscode/
+
+############################
+# Maven wrapper (opcional)
+############################
+.mvn/wrapper/maven-wrapper.jar
+!mvnw
+!mvnw.cmd
+
+############################
+# Spring Boot
+############################
+*.pid
+*.seed
+*.pid.lock
+
+############################
+# Archivos de configuración sensibles
+############################
+application-local.yml
+application-local.properties
+application-dev.yml
+application-dev.properties
+*.env
+
+############################
+# Docker
+############################
+*.log
+docker-compose.override.yml
+
+############################
+# Test outputs
+############################
+surefire-reports/
+failsafe-reports/
+
+############################
+# Coverage
+############################
+coverage/
+jacoco.exec
+
+############################
+# Otros
+############################
+node_modules/
+dist/
+build/
